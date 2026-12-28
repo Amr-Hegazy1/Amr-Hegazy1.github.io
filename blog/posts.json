@@ -1,0 +1,18 @@
+[
+  {
+    "slug": "why-people-are-looping-transformers",
+    "title": "Why people are looping transformers",
+    "series": "Looping transformers",
+    "date": "2026-12",
+    "updated": "2026-12-28",
+    "excerpt": "The goal of this article is to explain how these models work and why they are gaining popularity."
+  },
+  {
+    "slug": "gated-recurrent-transformers",
+    "title": "Gated Recurrent Transformers (GRT)",
+    "series": "Looping transformers",
+    "date": "2026-12",
+    "updated": "2026-12-28",
+    "excerpt": "This is our paper Gated Recurrent Transformers: Expressive Depth through Recurrent Modulation with Amr Alanwar and Mostafa Elhoushi, and I am just going to call it GRT for short because it is easier to say."
+  }
+]

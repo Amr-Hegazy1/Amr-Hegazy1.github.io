@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why people are looping transformers · Amr Hegazy</title>
+  <meta name="description" content="The goal of this article is to explain how these models work and why they are gaining popularity.">
+  <link rel="canonical" href="https://amr-hegazy1.github.io/blog/why-people-are-looping-transformers/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://amr-hegazy1.github.io/blog/why-people-are-looping-transformers/">
+  <meta property="og:title" content="Why people are looping transformers">
+  <meta property="og:description" content="The goal of this article is to explain how these models work and why they are gaining popularity.">
+  <meta property="og:image" content="https://amr-hegazy1.github.io/photo.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@amrhazemhegazy">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23b4352a'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23fff' text-anchor='middle'%3EAH%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <link rel="stylesheet" href="../../blog/blog.css">
+  <script>
+    try { const t = localStorage.getItem('theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "Why people are looping transformers",
+  "description": "The goal of this article is to explain how these models work and why they are gaining popularity.",
+  "url": "https://amr-hegazy1.github.io/blog/why-people-are-looping-transformers/",
+  "author": {
+    "@type": "Person",
+    "name": "Amr Hegazy",
+    "url": "https://amr-hegazy1.github.io/"
+  },
+  "dateModified": "2026-12-28"
+}
+  </script>
+</head>
+<body>
+  <nav class="topnav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="../../index.html">Amr Hegazy</a>
+      <div class="nav-links">
+        <a href="../../index.html#publications">Publications</a>
+        <a href="../../index.html#experience">Experience</a>
+        <a href="../../index.html#projects">Projects</a>
+        <a class="nav-keep" href="../../blog/index.html">Blog</a>
+        <a class="nav-keep" href="../../cv.pdf" target="_blank" rel="noopener">CV</a>
+        <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="wrap">
+    <article class="post">
+      <header class="post-head">
+        <p class="post-meta">Looping transformers · Part 1 of 2<br><time datetime="2026-12">Dec 2026</time> · Last updated <time datetime="2026-12-28">28 Dec 2026</time></p>
+        <h1>Why people are looping transformers</h1>
+      </header>
+<p>It seems that all of my X feed is talking about this "looping transformers" thing. Now this can be because I have my own work in looping transformers, shameless plug, but also because it was rumoured that one of OpenAI's models (GPT Astra) was indeed a looping transformer. And now you have the GLM model and the Inkling model. Hell, even Elon Musk is talking about the next generation of Grok being a looped transformer. Here are the X posts I am referring to. The goal of this article is to explain how these models work and why they are gaining popularity. Maybe even go through our work as well, which is part 2.</p>
+
+<figure><div class="xgrid">
+<div class="xslot"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/amir/status/2094953820464046312">Post by Amir Efrati on X</a></blockquote><a class="xfallback" href="https://x.com/amir/status/2094953820464046312" hidden><img src="x-amir-efrati.png" width="553" height="606" loading="lazy" alt="Screenshot of Amir Efrati's X post from 2 September 2026 saying OpenAI and others are quietly using loop transformers that do not show their thinking when scaled up, with The Information article card Secret Technique Behind OpenAI's Astra Model Sparks Security Concerns"></a></div>
+<div class="xslot"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/thinkymachines/status/2123871643797995872">Post by Thinking Machines on X</a></blockquote><a class="xfallback" href="https://x.com/thinkymachines/status/2123871643797995872" hidden><img src="x-thinking-machines.png" width="553" height="716" loading="lazy" alt="Screenshot of the Thinking Machines X post from 20 November 2026 announcing Inkling 2 Mini, a looped transformer with 26B parameters"></a></div>
+<div class="xslot"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/Zai_org/status/2124811995912286352">Post by Z.ai on X</a></blockquote><a class="xfallback" href="https://x.com/Zai_org/status/2124811995912286352" hidden><img src="x-zai.png" width="553" height="770" loading="lazy" alt="Screenshot of the Z.ai X post from 23 November 2026 introducing GLM-5.4, its first loop transformer"></a></div>
+<div class="xslot"><blockquote class="twitter-tweet" data-dnt="true"><a href="https://x.com/elonmusk/status/2136222634945790377">Post by Elon Musk on X</a></blockquote><a class="xfallback" href="https://x.com/elonmusk/status/2136222634945790377" hidden><img src="x-elon-musk.png" width="553" height="371" loading="lazy" alt="Screenshot of Elon Musk's X post from 24 December 2026 saying Grok 4.8 will use the 1.8T looped model"></a></div>
+</div>
+<noscript><style>.xfallback[hidden]{display:block}.xslot blockquote{display:none}</style></noscript>
+<figcaption>The X posts I am referring to. The Astra claim is a rumour that OpenAI has not confirmed. <a href="https://www.mint.security/blog/reasoning-without-tokens-recurrent-depth-transformers-and-what-they-mean-for-agent-security">Reporting on the Astra rumour</a></figcaption></figure>
+
+<h3>What is a loop?</h3>
+<figure><div class="drawing"><svg viewBox="0 0 700 240" role="img" aria-label="A transformer block whose output loops back into itself">
+<text x="355" y="34" text-anchor="middle" font-size="16">feed the output back in</text>
+<path d="M410 112 C 410 58, 300 58, 300 105 M300 105 l-7 -15 M300 105 l11 -12" stroke="#2b2b2b" stroke-width="2.5" fill="none" stroke-dasharray="7 6"/>
+<rect x="270" y="112" width="170" height="75" rx="10" fill="#dbe7fd" stroke="#2b2b2b" stroke-width="2.5"/>
+<path d="M150 149 L262 149 M262 149 l-16 -8 M262 149 l-16 8" stroke="#2b2b2b" stroke-width="2.5" fill="none"/>
+<path d="M440 149 L570 149 M570 149 l-16 -8 M570 149 l-16 8" stroke="#2b2b2b" stroke-width="2.5" fill="none"/>
+<text x="355" y="155" text-anchor="middle" font-size="20" font-weight="600">Transformer</text>
+</svg></div></figure>
+<p>Let's begin by defining what a loop is. At its core, it is just taking the output from a layer or a group of layers, which can be a transformer or anything else, and feeding it back into the same layers as input. Wait, that's it? Well, yes, that is the gist of it, and it can have more nuances than that obviously. In fact, this idea isn't all that new. For some time now we have had RNNs and they more or less do the same thing, except they reuse their weights across time as they read a sequence token by token, while a looping transformer reuses its weights across depth as it refines one representation pass after pass.</p>
+
+<h3>Why loop?</h3>
+<p>We have been seeing this trend of AI trying to solve these complex problems in mathematics, theoretical computer science and coding, such as Navier Stokes, the Riemann Hypothesis and P versus NP, and many more, if not now then at some point. In my opinion there have been three main things that contributed to this. One is model scaling from Kaplan et al., which essentially gave us this law that bigger models perform better "for free". The second is "thinking mode", where you have the model "reason" in terms of tokens before giving you an answer, and this was revolutionary. It was first created by OpenAI in their o1 series and then DeepSeek, our savior, came and democratized it to everyone by releasing R1 along with a full technical report, which created a boom in reasoning models. The third is obviously high quality data, but for the purpose of this article we can ignore it for now.</p>
+<p>So, back to the original question, why loop? Well, remember model scaling? When you loop you are essentially creating these "virtual layers". If you have a two layer network that you loop three times then you can think of it as if you have a six layer network for the price of two. What about "reasoning", you might ask? Well it has been hypothesised that this looping can be seen as thinking in the latent "continuous" space of the model rather than in the token "discrete" space, which is more efficient. Instead of spending tokens to think, the model spends depth, quietly refining a continuous representation before it has to commit to a word.</p>
+<figure><div class="drawing"><svg viewBox="0 0 700 190" role="img" aria-label="Two layers A and B looped three times equal six virtual layers">
+<g font-size="19" font-weight="600" text-anchor="middle">
+<rect x="60" y="55" width="52" height="80" rx="8" fill="#dbe7fd" stroke="#2b2b2b" stroke-width="2.5"/><text x="86" y="103">A</text>
+<rect x="122" y="55" width="52" height="80" rx="8" fill="#cdeee7" stroke="#2b2b2b" stroke-width="2.5"/><text x="148" y="103">B</text>
+<path d="M148 55 C 148 18, 86 18, 86 48 M86 48 l-7 -14 M86 48 l11 -11" stroke="#2b2b2b" stroke-width="2.5" fill="none" stroke-dasharray="7 6"/>
+<text x="117" y="24" font-size="16">×3</text>
+<text x="225" y="103" font-size="26">=</text>
+</g>
+<g font-size="19" font-weight="600" text-anchor="middle">
+<rect x="275" y="55" width="52" height="80" rx="8" fill="#dbe7fd" stroke="#2b2b2b" stroke-width="2.5"/><text x="301" y="103">A</text>
+<rect x="337" y="55" width="52" height="80" rx="8" fill="#cdeee7" stroke="#2b2b2b" stroke-width="2.5"/><text x="363" y="103">B</text>
+<rect x="399" y="55" width="52" height="80" rx="8" fill="#dbe7fd" stroke="#2b2b2b" stroke-width="2.5"/><text x="425" y="103">A</text>
+<rect x="461" y="55" width="52" height="80" rx="8" fill="#cdeee7" stroke="#2b2b2b" stroke-width="2.5"/><text x="487" y="103">B</text>
+<rect x="523" y="55" width="52" height="80" rx="8" fill="#dbe7fd" stroke="#2b2b2b" stroke-width="2.5"/><text x="549" y="103">A</text>
+<rect x="585" y="55" width="52" height="80" rx="8" fill="#cdeee7" stroke="#2b2b2b" stroke-width="2.5"/><text x="611" y="103">B</text>
+</g>
+<text x="456" y="168" text-anchor="middle" font-size="16">2 × 3 layers</text>
+</svg></div></figure>
+
+<h3>History</h3>
+<p>Now, it is also important to take a look at some history, because as my favourite quote goes, "those who fail to learn from history are doomed to repeat it". This form of loops began with RNNs, where you had a set of weights that you applied many times in a row and hoped that the network could remember what it saw up until that point. And funny enough most of NLP at that point relied on this type of architecture, that is before transformers of course. Then came the AI summer and we had transformers. People started experimenting with some form of looping, most notably ALBERT, which shared parameters across layers, and Universal Transformers, which applied one shared block recurrently and let the model decide how much depth each token needed.</p>
+<figure><img src="albert.png" width="1600" height="581" loading="lazy" alt="Figure from the ALBERT paper showing L2 distances and cosine similarity between input and output embeddings of each layer for BERT-large and ALBERT-large">
+<figcaption>Figure from ALBERT, how ALBERT works. Credit to Lan et al. <a href="https://arxiv.org/abs/1909.11942">arXiv:1909.11942</a></figcaption></figure>
+<figure><img src="universal-transformers.png" width="1600" height="813" loading="lazy" alt="Figure from the Universal Transformer paper showing the recurrent encoder and decoder blocks">
+<figcaption>Figure from Universal Transformers. Credit to Dehghani et al. <a href="https://arxiv.org/abs/1807.03819">arXiv:1807.03819</a></figcaption></figure>
+<p>Then came, in my opinion, the paper that started this all. Geiping et al. with Huginn. What this paper did was revive the field which seemed to have forgotten about this, and introduce two key things which every looping transformer at the moment relies on. The first is the prelude, shared core and coda architecture, and the second is something called prelude injection. I remember talking about this paper with my coauthors before the whole looping craze, back when it still felt like a niche corner of the literature.</p>
+
+<h3>Prelude, core and coda</h3>
+<figure><img src="huginn-architecture.png" width="1600" height="900" loading="lazy" alt="Main architecture figure from the Huginn paper showing the blue prelude block, the green recurrent block repeated with input injection, and the red coda block">
+<figcaption>The main figure from Huginn, how Huginn works. Credit to Geiping et al. <a href="https://arxiv.org/abs/2502.05171">arXiv:2502.05171</a></figcaption></figure>
+<p>So far the way I have talked about looping models was that you just take the whole model and feed its outputs back as inputs. But that is naive and hard to train because you tend to not get good representations. What Geiping et al. did was split the model into three parts, the prelude, the shared core and the coda.</p>
+<p>The prelude is essentially some sort of contextual preprocessing. It creates the representations that are needed for the next part. Think of it as if you have a factory that manufactures product A. Taking in all the raw materials at once can be exhaustive and decrease throughput, so what you do is have some third party create some parts for you so that it saves time and you do not have to reinvent the wheel. The prelude is the third party in that scenario. After that comes the shared core and this is where the looping actually happens. Typically, in this stage you start to see the "reasoning" thing we talked about, where the model representations get more and more refined. This is the main assembly line in our previous analogy. Then comes the coda and you can think of the coda as a translator between the iterative refinement stage and the final decoding stage. Think of the coda as the final packing station. That's it.</p>
+<p>How many blocks you put in the prelude, core and coda is up to you. That is an architecture decision. You can choose 1+1×10+1 or 2+5×4+2, and the notation is what part 2 uses for results. A model written as 1+1×10+1 stores three blocks and runs twelve, and that distinction between physical depth and executed depth is basically the whole game.</p>
+
+<h3>Prelude injection</h3>
+<p>In the Geiping diagram you may have noticed the arrows going from the prelude and into each loop. That is the prelude injection. Essentially, what this does is that the shared core can "forget" what the original context was that it got from the prelude, so we "inject" it into each loop so that it does not forget it. You can do this by either adding the prelude output after every loop or concatenating the loop output with the prelude before feeding it into the block. In the Huginn notation, with <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>P</mi></mrow><annotation encoding="application/x-tex">P</annotation></semantics></math></span> the prelude, <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span> the recurrent core, <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>C</mi></mrow><annotation encoding="application/x-tex">C</annotation></semantics></math></span> the coda and <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">e</mi></mrow><annotation encoding="application/x-tex">\mathbf{e}</annotation></semantics></math></span> the prelude output, the whole model is</p>
+<div class="eq"><span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><semantics><mrow><mi mathvariant="bold">e</mi><mo>=</mo><mi>P</mi><mo stretchy="false">(</mo><mi mathvariant="bold">x</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"/><msub><mi mathvariant="bold">s</mi><mn>0</mn></msub><mo>∼</mo><mi mathvariant="script">N</mi><mo stretchy="false">(</mo><mn mathvariant="bold">0</mn><mo separator="true">,</mo><msup><mi>σ</mi><mn>2</mn></msup><mi>I</mi><mo stretchy="false">)</mo><mo separator="true">,</mo><mspace width="2em"/><msub><mi mathvariant="bold">s</mi><mi>i</mi></msub><mo>=</mo><mi>R</mi><mo stretchy="false">(</mo><mi mathvariant="bold">e</mi><mo separator="true">,</mo><msub><mi mathvariant="bold">s</mi><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></msub><mo stretchy="false">)</mo><mtext> for </mtext><mi>i</mi><mo>∈</mo><mo stretchy="false">{</mo><mn>1</mn><mo separator="true">,</mo><mo>…</mo><mo separator="true">,</mo><mi>r</mi><mo stretchy="false">}</mo><mo separator="true">,</mo><mspace width="2em"/><mi mathvariant="bold">p</mi><mo>=</mo><mi>C</mi><mo stretchy="false">(</mo><msub><mi mathvariant="bold">s</mi><mi>r</mi></msub><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">\mathbf{e} = P(\mathbf{x}), \qquad \mathbf{s}_0 \sim \mathcal{N}(\mathbf{0}, \sigma^2 I), \qquad \mathbf{s}_i = R(\mathbf{e}, \mathbf{s}_{i-1}) \ \text{for } i \in \{1, \dots, r\}, \qquad \mathbf{p} = C(\mathbf{s}_r)</annotation></semantics></math></span></div>
+<p>where the <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi mathvariant="bold">e</mi></mrow><annotation encoding="application/x-tex">\mathbf{e}</annotation></semantics></math></span> going into every application of <span class="katex"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>R</mi></mrow><annotation encoding="application/x-tex">R</annotation></semantics></math></span> is the injection. Recent mechanistic analysis shows that this injection helps in keeping the looped model's eigenvalues inside the unit circle, which is just fancy words for saying that it stabilises the looping dynamics and helps it converge to a fixed point, which is something you want.</p>
+<figure><img src="eigenvalues.png" width="1600" height="474" loading="lazy" alt="Figure from a mechanistic analysis of looped reasoning language models showing cosine similarity to the fixed point, residual stream norms, and the spectral distribution of the recurrent block Jacobian with eigenvalues inside the unit circle">
+<figcaption>Figure from the mechanistic analysis paper, the eigenvalue figure. Credit to the authors. <a href="https://arxiv.org/abs/2604.11791">arXiv:2604.11791</a></figcaption></figure>
+<p>You have now successfully built a looping transformer. The one thing I have not answered yet is how the same shared weights are supposed to behave differently on loop one and loop six, because if they just keep proposing the same update then looping buys you very little. Identical weights tend to produce almost the same thing, and we want them to produce very different hidden states to simulate how a normal transformer works, where each layer has its own specialisation. That is where gates come in, and that is our work, so that is part 2.</p>
+<p class="pull">If recurrence over time needed a gate back in the LSTM days, maybe recurrence over depth needs one too.</p>
+
+<h3>References</h3>
+<ul class="refs">
+<li>Geiping et al. Scaling up Test-Time Compute with Latent Reasoning, the Huginn paper, prelude core coda and prelude injection. <a href="https://arxiv.org/abs/2502.05171">arXiv:2502.05171</a></li>
+<li>A Mechanistic Analysis of Looped Reasoning Language Models, the eigenvalue figure. <a href="https://arxiv.org/abs/2604.11791">arXiv:2604.11791</a></li>
+<li>Dehghani et al. Universal Transformers. <a href="https://arxiv.org/abs/1807.03819">arXiv:1807.03819</a></li>
+<li>Lan et al. ALBERT, parameter sharing across layers. <a href="https://arxiv.org/abs/1909.11942">arXiv:1909.11942</a></li>
+<li>Kaplan et al. Scaling laws for neural language models.</li>
+<li>DeepSeek-AI. DeepSeek-R1, reasoning made public with a full technical report.</li>
+<li>Efrati, Palazzolo and Drew. The Information report that OpenAI's GPT Astra uses recurrent depth, 1 September 2026. Rumour, not confirmed by OpenAI. Summary at <a href="https://www.mint.security/blog/reasoning-without-tokens-recurrent-depth-transformers-and-what-they-mean-for-agent-security">mint.security</a></li>
+<li>Thinking Machines. Inkling 2 Mini announcement on X, 20 November 2026. <a href="https://x.com/thinkymachines/status/2123871643797995872">x.com/thinkymachines</a></li>
+<li>Z.ai. GLM-5.4 announcement on X, 23 November 2026. <a href="https://x.com/Zai_org/status/2124811995912286352?ref_src=twsrc%5Etfw&ref=testingcatalog.com">x.com/Zai_org</a></li>
+<li>Musk. Grok 4.8 looped model post on X, 24 December 2026. <a href="https://x.com/elonmusk/status/2136222634945790377">x.com/elonmusk</a></li>
+</ul>
+<p class="note">Figures from other papers are credited under each figure, with a link to the source on arXiv.</p>
+    </article>
+    <nav class="post-links" aria-label="More in this series">
+      <a class="next" href="../gated-recurrent-transformers/index.html"><span>Part 2 of 2</span>Gated Recurrent Transformers (GRT)</a>
+    </nav>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Reach me at <a href="mailto:amr.hegazy128@gmail.com">amr.hegazy128@gmail.com</a> or <a href="https://x.com/amrhazemhegazy" target="_blank" rel="noopener">@amrhazemhegazy</a>.</p>
+    <p class="muted">© 2026 Amr Hegazy</p>
+  </footer>
+
+  <script src="../../blog/blog.js"></script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</body>
+</html>

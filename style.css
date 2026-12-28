@@ -188,7 +188,7 @@ a.card:hover { text-decoration: none; border-color: var(--accent); transform: tr
 @media (max-width: 680px) {
   .wrap { padding: 0 16px; }
   .nav-links { gap: 14px; }
-  .nav-links a:not([href="cv.pdf"]) { display: none; }
+  .nav-links a:not(.nav-keep) { display: none; }
   .hero { flex-direction: column; align-items: flex-start; gap: 20px; padding-top: 40px; }
   .avatar { width: 112px; height: 112px; }
   h1 { font-size: 2.4rem; }
