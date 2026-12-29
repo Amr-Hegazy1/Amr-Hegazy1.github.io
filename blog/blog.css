@@ -46,6 +46,7 @@
 .eq { padding: 6px 0 12px; font-size: 1.06rem; text-align: center; overflow-x: auto; }
 .eq mspace { width: .7em; }
 .post table { width: 100%; border-collapse: collapse; font: .88rem/1.5 var(--sans); margin: 18px 0 24px; }
+.post table caption { caption-side: bottom; text-align: left; font: .85rem/1.5 var(--sans); color: var(--muted); padding-top: 8px; }
 .post th, .post td { text-align: left; padding: 8px 7px; border-bottom: 1px solid var(--rule); }
 .post th { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
 .post th.n, .post td.n { text-align: right; }
