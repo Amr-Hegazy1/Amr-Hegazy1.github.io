@@ -52,7 +52,7 @@ def page(title, description, path, up, body, article_data=""):
   <meta property="og:description" content="{esc(description)}">
   <meta property="og:image" content="{SITE}/photo.jpg">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:site" content="@amrhazemhegazy">
+  <meta name="twitter:site" content="@_amrhegazy">
   {head}  <link rel="stylesheet" href="{up}style.css">
   <link rel="stylesheet" href="{up}blog/blog.css">
   <script>
@@ -79,7 +79,7 @@ def page(title, description, path, up, body, article_data=""):
   </main>
 
   <footer class="wrap footer">
-    <p>Reach me at <a href="mailto:amr.hegazy128@gmail.com">amr.hegazy128@gmail.com</a> or <a href="https://x.com/amrhazemhegazy" target="_blank" rel="noopener">@amrhazemhegazy</a>.</p>
+    <p>Reach me at <a href="mailto:amr.hegazy128@gmail.com">amr.hegazy128@gmail.com</a> or <a href="https://x.com/_amrhegazy" target="_blank" rel="noopener">@_amrhegazy</a>.</p>
     <p class="muted">© {datetime.date.today().year} Amr Hegazy</p>
   </footer>
 
